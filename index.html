@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Para Laisa Emanuelly ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+        overflow: hidden;
+        font-family: 'Georgia', serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .poema {
+        background: rgba(255, 255, 255, 0.9);
+        padding: 28px;
+        border-radius: 20px;
+        text-align: center;
+        max-width: 90%;
+        width: 480px;
+        box-shadow: 0 0 25px rgba(0,0,0,0.25);
+        animation: surgir 2s ease;
+        z-index: 10;
+    }
+
+    @keyframes surgir {
+        from { opacity: 0; transform: scale(0.9); }
+        to { opacity: 1; transform: scale(1); }
+    }
+
+    .poema h1 {
+        color: #e63946;
+        margin-bottom: 15px;
+        font-size: 26px;
+    }
+
+    .poema p {
+        font-size: 18px;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    .assinatura {
+        margin-top: 15px;
+        font-size: 14px;
+        color: #777;
+    }
+
+    .heart {
+        position: absolute;
+        animation: fall linear infinite;
+        pointer-events: none;
+    }
+
+    @keyframes fall {
+        from {
+            transform: translateY(-10vh) rotate(0deg);
+            opacity: 1;
+        }
+        to {
+            transform: translateY(110vh) rotate(360deg);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="poema">
+    <h1>Para Laisa Emanuelly ❤️</h1>
+    <p>
+        Laisa Emanuelly, meu amor,<br>
+        teu nome já é poesia no ar.<br>
+        Há nove meses meu mundo ganhou cor<br>
+        desde o dia em que decidi te amar.<br><br>
+
+        Teu sorriso é meu abrigo,<br>
+        teu olhar, minha direção.<br>
+        Em teus braços encontro o sentido<br>
+        que acalma meu coração.<br><br>
+
+        Hoje, amanhã e o dia inteiro,<br>
+        eu escolho você, meu amor verdadeiro.
+    </p>
+    <div class="assinatura">
+        Com amor, para sempre ❤️
+    </div>
+</div>
+
+<script>
+    function criarCoracao() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤️";
+
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = Math.random() * 22 + 14 + "px";
+        heart.style.animationDuration = Math.random() * 3 + 4 + "s";
+        heart.style.opacity = Math.random() * 0.5 + 0.5;
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 7000);
+    }
+
+    setInterval(criarCoracao, 250);
+</script>
+
+</body>
+</html>
